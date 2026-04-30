@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>D3 Portal</title>
+
+<style>
+body{
+  margin:0;
+  font-family:Arial;
+  background:linear-gradient(135deg,#0f172a,#020617);
+  color:white;
+  text-align:center;
+}
+
+/* Background */
+.bg{
+  position:fixed;
+  width:100%;
+  height:100%;
+  background:radial-gradient(circle,rgba(34,211,238,0.2),transparent 60%),
+             radial-gradient(circle,rgba(34,197,94,0.2),transparent 60%);
+  animation:moveBg 6s infinite alternate;
+  z-index:-1;
+}
+@keyframes moveBg{
+  0%{transform:scale(1);}
+  100%{transform:scale(1.2) translate(20px,-20px);}
+}
+
+/* LOGIN */
+.login-box{
+  width:300px;
+  margin:120px auto;
+  padding:20px;
+  border-radius:15px;
+  background:rgba(255,255,255,0.05);
+  box-shadow:0 0 20px rgba(0,255,200,0.2);
+}
+
+input{
+  width:90%;
+  padding:10px;
+  margin:8px 0;
+  border:none;
+  border-radius:8px;
+}
+
+button{
+  width:100%;
+  padding:10px;
+  background:#22c55e;
+  border:none;
+  border-radius:8px;
+  font-weight:bold;
+  cursor:pointer;
+}
+button:hover{background:#16a34a}
+
+/* DASHBOARD */
+.dashboard{display:none;padding:20px}
+
+.card{
+  width:320px;
+  margin:15px auto;
+  padding:20px;
+  border-radius:15px;
+  background:rgba(255,255,255,0.05);
+  box-shadow:0 0 15px rgba(0,255,200,0.2);
+}
+
+/* Instagram header */
+.avatar{
+  width:80px;
+  height:80px;
+  margin:auto;
+  border-radius:50%;
+  background:#22c55e;
+  line-height:80px;
+  font-size:30px;
+  font-weight:bold;
+}
+</style>
+</head>
+
+<body>
+
+<div class="bg"></div>
+
+<!-- LOGIN -->
+<div class="login-box" id="loginBox">
+<h2>🔐 Login</h2>
+<input type="text" id="user" placeholder="Username">
+<input type="password" id="pass" placeholder="Password">
+<button onclick="login()">Login</button>
+</div>
+
+<!-- DASHBOARD -->
+<div class="dashboard" id="dashboard">
+
+<h1>🔥 Welcome</h1>
+
+<!-- INSTAGRAM HEADER -->
+<div class="card">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" width="60">
+  <h2>📸 My Instagram</h2>
+  <p>@1noctxy</p>
+  <button onclick="window.open('https://instagram.com/1noctxy','_blank')">
+    Open Instagram
+  </button>
+</div>
+
+<!-- TELEGRAM -->
+<div class="card">
+  <h3>🤖 Telegram Bot</h3>
+  <p>Chat for help & support</p>
+  <button onclick="window.open('https://t.me/ankitportalbot','_blank')">
+    Open Bot
+  </button>
+</div>
+
+<!-- SECURITY TIPS -->
+<div class="card">
+  <h3>🔐 Security Tips</h3>
+  <ul style="text-align:left;">
+    <li>Strong password use karo</li>
+    <li>2FA ON rakho</li>
+    <li>Unknown links par click mat karo</li>
+    <li>OTP share mat karo</li>
+  </ul>
+</div>
+
+<!-- LOGOUT -->
+<div class="card">
+  <button onclick="logout()">Logout</button>
+</div>
+
+</div>
+
+<script>
+function login(){
+let u=document.getElementById("user").value;
+let p=document.getElementById("pass").value;
+
+if(u==="admin" && p==="1234"){
+document.getElementById("loginBox").style.display="none";
+document.getElementById("dashboard").style.display="block";
+}
+else{
+alert("Wrong username or password!");
+}
+}
+
+function logout(){
+location.reload();
+}
+</script>
+
+</body>
+</html>
+<script>
+function login(){
+let u=document.getElementById("user").value;
+let p=document.getElementById("pass").value;
+
+if(u==="ANKIT007" && p==="17122013"){
+document.getElementById("loginBox").style.display="none";
+document.getElementById("dashboard").style.display="block";
+}
+else{
+alert("Wrong username or password!");
+}
+}
+
+function logout(){
+location.reload();
+}
+</script>
+<div class="card">
+  <p>
+    For help regarding Instagram account bans or suspension recovery, join our Telegram bot.
+  </p>
+</div>
+<div class="card" style="text-align:center;">
+
+  <h1 style="color:#22d3ee; overflow:hidden; white-space:nowrap; border-right:3px solid #22d3ee;
+  width:0; animation:typing 3s steps(30,end) forwards, blink 0.8s infinite;">
+    🚀 Welcome to ANKIT Portal
+  </h1>
+
+  <p style="opacity:0.8;">
+    Your all-in-one help & social hub
+  </p>
+
+</div>
+
+<style>
+@keyframes typing {
+  from { width: 0 }
+  to { width: 100% }
+}
+
+@keyframes blink {
+  50% { border-color: transparent }
+}
+</style>
+<div class="card" style="background:rgba(34,197,94,0.1); border:1px solid #22c55e;">
+
+  <h3>🔐 Login Details</h3>
+
+  <p><b>Username:</b> ANKIT007</p>
+  <p><b>Password:</b> 17122013</p>
+
+</div>
